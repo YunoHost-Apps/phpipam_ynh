@@ -5,7 +5,7 @@ name = "phpIPAM"
 description.en = "Web IP address management application"
 description.fr = "Application web de gestion d'adresses IP"
 
-version = "1.9.2~ynh1"
+version = "1.9.3~ynh1"
 
 maintainers = []
 
@@ -43,8 +43,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/phpipam/phpipam/archive/refs/tags/v1.9.2.tar.gz"
-        sha256 = "952c37106fa0559ccb277d975742781755d2cffb42d17ce63287872c46936a4f"
+        url = "https://github.com/phpipam/phpipam/archive/refs/tags/v1.9.3.tar.gz"
+        sha256 = "4015542df4e9bd78e0bf0ae23d262464d57004b5251240743982ff217bb357b2"
         autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
