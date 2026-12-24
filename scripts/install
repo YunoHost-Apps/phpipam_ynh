@@ -26,7 +26,7 @@ ynh_script_progression "Adding database configuration..."
 ynh_mysql_db_shell < $install_dir/db/SCHEMA.sql
 
 #=================================================
-# INSTALL BOOKSTACK WITH COMPOSER
+# INSTALL WITH COMPOSER
 #=================================================
 ynh_script_progression "Installing $app with Composer..."
 
