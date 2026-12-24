@@ -26,6 +26,14 @@ ynh_script_progression "Adding database configuration..."
 ynh_mysql_db_shell < $install_dir/db/SCHEMA.sql
 
 #=================================================
+# INSTALL BOOKSTACK WITH COMPOSER
+#=================================================
+ynh_script_progression "Installing $app with Composer..."
+
+ynh_composer_exec install --no-dev
+
+
+#=================================================
 # NGINX CONFIGURATION
 #=================================================
 ynh_script_progression "Configuring NGINX web server..."
