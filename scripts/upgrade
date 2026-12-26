@@ -30,6 +30,13 @@ ynh_script_progression "Updating configuration..."
 ynh_config_add --template="config.dist.php" --destination="$install_dir/config.php"
 
 #=================================================
+# UPDATE WITH COMPOSER
+#=================================================
+ynh_script_progression "Updating $app with Composer..."
+
+ynh_composer_exec install --no-dev
+
+#=================================================
 # END OF SCRIPT
 #=================================================
 
